@@ -36,11 +36,11 @@ and improving developer workflows.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 08 November 2026 - To: 08 December 2026
+From: 09 November 2026 - To: 09 December 2026
 
-Go                                   ███████████████▓░░░░░░░░░   63.11 %
-YAML                                 ███▓░░░░░░░░░░░░░░░░░░░░░   14.61 %
-Other                                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.39 %
+Go                                   ████████████████▒░░░░░░░░   65.02 %
+YAML                                 ███▓░░░░░░░░░░░░░░░░░░░░░   14.65 %
+Other                                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.74 %
 ```
 
 <!--END_SECTION:waka-->
