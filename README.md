@@ -36,7 +36,7 @@ and improving developer workflows.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 30 December 2026
+From: 01 December 2026 - To: 31 December 2026
 
 Go                                   ███████████░░░░░░░░░░░░░░   44.57 %
 YAML                                 █████▓░░░░░░░░░░░░░░░░░░░   23.18 %
